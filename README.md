@@ -1,2 +1,0 @@
-# cissppro
-PRIVACY POLICY
